@@ -11,7 +11,7 @@ import org.json.JSONObject
 import org.jsoup.nodes.Element
 
 class JetFilmizle : MainAPI() {
-    override var mainUrl = "https://jetfilmizle.eu"
+    override var mainUrl = "https://jetfilmizle.uk"
     override var name = "JetFilmizle"
     override val hasMainPage = true
     override var lang = "tr"
